@@ -10,7 +10,7 @@ wheels/
 .venv
 
 # Outputs
-outputs/
+outputs/*
 # but add to git the outputs/attention-is-all-you-need.md file
 !outputs/attention-is-all-you-need.md
 
