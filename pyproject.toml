@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arxiv-html-parser"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+arxiv-parser = "arxiv_html_parser.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
